@@ -6,17 +6,10 @@ I'm a Software Developer specializing in Odoo development, with a background in 
 
 I enjoy building business applications, customizing ERP solutions, developing Odoo modules, and solving real-world technical challenges.
 
-- 💻 Currently working as an **Odoo Developer**.
 - 🐍 Interested in Python Development and ERP Systems.
 - ⚙️ Exploring Odoo ORM, Custom Modules, Integrations, and Business Workflows.
 - 🧠 Competitive Programming enthusiast with 1,600+ problems solved on Codeforces.
 - 📍 Based in Egypt.
-
----
-
-## 🌐 Connect With Me
-
-- 💼 LinkedIn: [Mahmoud Mohamed](https://www.linkedin.com/in/ma-eltawel/)
 
 ---
 
