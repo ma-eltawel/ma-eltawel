@@ -1,179 +1,110 @@
-
-<div align="center">
-
 # Mahmoud Mohamed
 
 ### Software Engineer | Odoo Developer | Full-Stack Developer
 
-Building business applications, backend systems, and modern web experiences.
+I build business applications and web solutions, with a focus on Odoo ERP development, Python backend engineering, and full-stack development.
 
-<p>
-  <a href="https://github.com/ma-eltawel">
-    <img src="https://img.shields.io/badge/GitHub-ma--eltawel-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/ma-eltawel">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://t.me/ma_eltawel">
-    <img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram" />
-  </a>
-</p>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Odoo+Developer;Full-Stack+Developer;Python+%26+Backend+Engineering;Problem+Solver" />
-
-</div>
+I enjoy solving engineering problems, designing business workflows, and turning complex requirements into practical software solutions.
 
 ---
 
-## 👨‍💻 About Me
+### About Me
 
-I'm a Software Engineer interested in building practical, reliable, and scalable software solutions.
-
-My main focus is **Odoo Development, Python Backend Engineering, and Full-Stack Web Development**.
-
-I enjoy understanding how systems work, designing business logic, solving complex problems, and turning ideas into functional applications.
-
-- 💼 Focused on Odoo ERP development and customization.
-- 🐍 Working with Python and backend development.
-- 🌐 Interested in building end-to-end web applications.
-- 🗄️ Experienced with relational and NoSQL database concepts.
-- 🧠 Competitive programmer and problem-solving enthusiast.
-- 🤖 Exploring AI-assisted software engineering and coding agents.
-- 🤝 Interested in software engineering, collaboration, and open-source projects.
+- 💼 Focused on Software Engineering and Odoo ERP Development.
+- 🐍 Working with Python, Odoo ORM, and PostgreSQL.
+- ⚙️ Interested in ERP customization, integrations, and backend architecture.
+- 🌐 Background in Full-Stack Web Development.
+- 🧠 Codeforces Specialist with 1,600+ problems solved.
+- 🤖 Exploring AI-assisted software engineering and autonomous coding agents.
+- 📍 Egypt.
 
 ---
 
-## 🛠️ Tech Stack
+### Technical Skills
 
-### Backend & ERP Development
+**Backend & ERP**
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,postgres,php,nodejs,express" />
-</p>
+Python · Odoo · Odoo ORM · PostgreSQL · XML · QWeb · PHP · MySQL
 
-- Odoo Framework
-- Python
-- PostgreSQL
-- XML & QWeb
-- ORM & Business Logic
-- REST APIs
+**Frontend**
 
-### Frontend Development
+HTML5 · CSS3 · JavaScript · TypeScript · React · Bootstrap
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap" />
-</p>
+**Databases**
 
-- HTML5 & CSS3
-- JavaScript (ES6+)
-- TypeScript
-- React.js
-- Responsive Web Design
-- Bootstrap
+PostgreSQL · MySQL · MongoDB · Firebase
 
-### Databases
+**Tools & Environment**
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase" />
-</p>
-
-- PostgreSQL
-- MySQL
-- MongoDB
-- Firebase
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,php" />
-</p>
-
-### Tools & Development Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,pycharm" />
-</p>
-
-- Git & GitHub
-- Linux
-- Docker
-- Postman
-- AI Coding Agents
-- Software Debugging & Code Review
+Git · GitHub · Linux · PyCharm · AI Coding Agents
 
 ---
 
-## 🎯 Core Areas of Interest
+### Professional Focus
 
-| Area | Focus |
+| Domain | Areas of Focus |
 |---|---|
-| Odoo Development | Custom Modules, ORM, Business Logic, ERP |
-| Backend Engineering | Python, APIs, Databases |
-| Full-Stack Development | Frontend & Backend Integration |
-| Database Engineering | SQL, PostgreSQL, Data Modeling |
-| Problem Solving | Algorithms & Data Structures |
-| AI-Assisted Engineering | AI Coding Agents & Development Workflows |
+| Odoo Development | Custom Modules, ORM, Models, Views, Business Logic |
+| Backend Engineering | Python, APIs, Database Design |
+| Full-Stack Development | Frontend, Backend Integration |
+| Software Engineering | Problem Solving, Debugging, Clean Code |
+| AI-Assisted Development | Coding Agents, Development Workflows |
 
 ---
 
-## 🧠 Problem Solving
+### Problem Solving
 
-Competitive programming has played an important role in developing my analytical thinking and problem-solving skills.
+**Codeforces Specialist**
 
-- 🏅 Codeforces Specialist.
-- 💻 Solved 1,600+ programming problems.
-- 📚 Strong interest in algorithms and data structures.
-- ⚡ Focused on writing efficient and maintainable solutions.
-
----
-
-## 🏆 Leadership & Activities
-
-- **ACM Minia** — Head of Technical Committee & Instructor.
-- **ACM Minia** — Vice Head of HR Committee.
-- **Bio Code Minia** — Vice Head of Technical Committee.
-- **ECPC 2022** — Qualification Programming Contest.
-- **Rally Startup Competition 2024**.
-- **6th Olympiad ITA-SDGs 2024**.
+- 1,600+ programming problems solved.
+- Strong interest in Algorithms and Data Structures.
+- Competitive Programming and Analytical Thinking.
 
 ---
 
-## 📚 Technical Learning Journey
+### Leadership & Activities
 
-- **ITI – Open Source Development (2021)**
-  HTML, CSS, MySQL, PHP, WordPress.
-- **ITI – MERN Stack Development (2022)**
-  JavaScript, ES6, TypeScript, MongoDB, React.js.
-- **ITI – Web Fundamentals (2023)**
-  HTML, CSS, Bootstrap, JavaScript, Firebase.
-- **NTI – CCNA v7 (2024)**
+**ACM Minia**
+- Head of Technical Committee & Instructor.
+- Vice Head of HR Committee.
 
----
+**Bio Code Minia**
+- Vice Head of Technical Committee.
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ma-eltawel&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ma-eltawel&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=ma-eltawel&theme=tokyonight&hide_border=true" />
-
-</div>
+**Competitions**
+- ECPC Qualification Programming Contest — 2022.
+- Rally Startup Competition — 2024.
+- 6th Olympiad ITA-SDGs — 2024.
 
 ---
 
-## 🤝 Let's Connect
+### Training & Certifications
 
-I'm always interested in connecting with developers, learning new technologies, and collaborating on meaningful software projects.
+**Information Technology Institute (ITI)**
 
-<div align="center">
+- Open Source Development — 2021.
+- MERN Stack Development — 2022.
+- Web Fundamentals — 2023.
 
-<a href="https://github.com/ma-eltawel">GitHub</a> •
-<a href="https://www.linkedin.com/in/ma-eltawel">LinkedIn</a> •
-<a href="https://t.me/ma_eltawel">Telegram</a>
+**National Telecommunication Institute (NTI)**
 
-**Building. Learning. Improving.**
+- CCNA v7 — 2024.
 
-</div>
+---
+
+### GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ma-eltawel&show_icons=true&hide_border=true&theme=transparent" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ma-eltawel&layout=compact&hide_border=true&theme=transparent" />
+</p>
+
+---
+
+### Connect
+
+- LinkedIn: https://www.linkedin.com/in/ma-eltawel
+- GitHub: https://github.com/ma-eltawel
+- Telegram: https://t.me/ma_eltawel
+
+**Engineering solutions. Solving problems. Building continuously.**
